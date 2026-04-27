@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Trivial</title>
+    <style>
+        body { font-family: Arial; background: #f0f0f0; }
+        .container { max-width: 600px; margin: 40px auto; background: white; padding: 20px; border-radius: 8px; }
+        h1 { color: #333; }
+        #question { font-size: 18px; margin: 20px 0; }
+        .opciones { display: flex; flex-direction: column; gap: 10px; }
+        button { padding: 12px; font-size: 16px; cursor: pointer; border: none; border-radius: 5px; background: #007bff; color: white; }
+        button:hover { background: #0056b3; }
+        #resultado { font-size: 18px; font-weight: bold; margin: 20px 0; }
+        #puntos { font-size: 20px; color: #28a745; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Trivial</h1>
+        
+        <div id="selectorTema">
+            <p>Elige un tema:</p>
+            <button id="btnCine">Cine</button>
+            <button id="btnHistoria">Historia</button>
+            <button id="btnCiencia">Ciencia</button>
+        </div>
+        
+        <div id="juego" style="display: none;">
+            <div id="puntos">Puntos: 0</div>
+            <p id="question">Cargando pregunta...</p>
+            <div class="opciones" id="opciones"></div>
+            <p id="resultado"></p>
+            <button id="btnNuevaPregunta">Nueva pregunta</button>
+        </div>
+    </div>
+
+    <script src="trivia.js"></script>
+</body>
+</html>

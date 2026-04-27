@@ -1,0 +1,158 @@
+{
+  "cineQuestions": [
+    {
+      "question": "¿En qué año se estrenó 'El Padrino'?",
+      "options": ["1972", "1975", "1980", "1985"],
+      "correct": 0
+    },
+    {
+      "question": "¿Quién dirigió 'Titanic'?",
+      "options": ["Spielberg", "James Cameron", "Nolan", "Scorsese"],
+      "correct": 1
+    },
+    {
+      "question": "¿Cuál es la película más taquillera?",
+      "options": ["Avatar", "Avengers", "Titanic", "Avatar 2"],
+      "correct": 3
+    },
+    {
+      "question": "¿En qué película aparece DiCaprio con DeNiro?",
+      "options": ["Inception", "The Wolf of Wall Street", "Taxi Driver", "El Iris"],
+      "correct": 1
+    },
+    {
+      "question": "¿Quién dirigió 'Pulp Fiction'?",
+      "options": ["Coen Brothers", "Tarantino", "Fincher", "Kubrick"],
+      "correct": 1
+    },
+    {
+      "question": "¿Cuántas películas de 'Harry Potter' hay?",
+      "options": ["6", "7", "8", "10"],
+      "correct": 2
+    },
+    {
+      "question": "¿Quién es el director de 'Inception'?",
+      "options": ["Spielberg", "Christopher Nolan", "Ridley Scott", "Villeneuve"],
+      "correct": 1
+    },
+    {
+      "question": "¿En qué año se estrenó 'Back to the Future'?",
+      "options": ["1984", "1985", "1986", "1987"],
+      "correct": 1
+    },
+    {
+      "question": "¿Quién ganó el Oscar como mejor actor en 'Forrest Gump'?",
+      "options": ["Tom Hanks", "Gary Oldman", "Liam Neeson", "Jeff Bridges"],
+      "correct": 0
+    },
+    {
+      "question": "¿Cuál es la película de Marvel más taquillera?",
+      "options": ["Iron Man", "Avengers Infinity War", "Avengers Endgame", "Thor"],
+      "correct": 2
+    }
+  ],
+  "historiaQuestions": [
+    {
+      "question": "¿En qué año cayó el muro de Berlín?",
+      "options": ["1989", "1991", "1987", "1990"],
+      "correct": 0
+    },
+    {
+      "question": "¿Quién fue el primer presidente de Estados Unidos?",
+      "options": ["Abraham Lincoln", "George Washington", "Thomas Jefferson", "John Adams"],
+      "correct": 1
+    },
+    {
+      "question": "¿En qué año comenzó la Segunda Guerra Mundial?",
+      "options": ["1935", "1939", "1941", "1945"],
+      "correct": 1
+    },
+    {
+      "question": "¿Cuál fue la primera civilización conocida?",
+      "options": ["Egipcia", "Mesopotámica", "Griega", "Romana"],
+      "correct": 1
+    },
+    {
+      "question": "¿Quién descubrió América en 1492?",
+      "options": ["Vasco da Gama", "Cristóbal Colón", "Fernando Magallanes", "Hernán Cortés"],
+      "correct": 1
+    },
+    {
+      "question": "¿En qué año terminó la Primera Guerra Mundial?",
+      "options": ["1914", "1918", "1920", "1930"],
+      "correct": 1
+    },
+    {
+      "question": "¿Cuál fue el imperio más grande de la historia?",
+      "options": ["Romano", "Mongol", "Británico", "Español"],
+      "correct": 1
+    },
+    {
+      "question": "¿Quién fue el líder de la Revolución Francesa?",
+      "options": ["Luis XVI", "Napoleón Bonaparte", "Maximilien Robespierre", "María Antonieta"],
+      "correct": 2
+    },
+    {
+      "question": "¿En qué año se independizó Estados Unidos?",
+      "options": ["1776", "1783", "1800", "1812"],
+      "correct": 0
+    },
+    {
+      "question": "¿Cuál fue la causa principal de la Guerra Fría?",
+      "options": ["Diferencias económicas", "Conflictos territoriales", "Ideologías opuestas", "Rivalidades comerciales"],
+      "correct": 2
+    }
+  ],
+  "cienciaQuestions": [
+    {
+      "question": "¿Cuál es el símbolo químico del agua?",
+      "options": ["H2O", "CO2", "O2", "NaCl"],
+      "correct": 0
+    },
+    {
+      "question": "¿Cuántos planetas hay en el sistema solar?",
+      "options": ["7", "8", "9", "10"],
+      "correct": 1
+    },
+    {
+      "question": "¿Qué gas respiramos para vivir?",
+      "options": ["Nitrógeno", "Oxígeno", "Dióxido de carbono", "Hidrógeno"],
+      "correct": 1
+    },
+    {
+      "question": "¿Cuál es la velocidad de la luz?",
+      "options": ["300.000 km/s", "150.000 km/s", "500.000 km/s", "1.000.000 km/s"],
+      "correct": 0
+    },
+    {
+      "question": "¿Qué órgano bombea la sangre?",
+      "options": ["Pulmones", "Hígado", "Corazón", "Riñones"],
+      "correct": 2
+    },
+    {
+      "question": "¿Cuál es el elemento más abundante en la Tierra?",
+      "options": ["Hierro", "Oxígeno", "Silicio", "Aluminio"],
+      "correct": 1
+    },
+    {
+      "question": "¿Qué científico formuló la teoría de la relatividad?",
+      "options": ["Newton", "Einstein", "Galileo", "Darwin"],
+      "correct": 1
+    },
+    {
+      "question": "¿Cuántos huesos tiene el cuerpo humano adulto?",
+      "options": ["206", "208", "210", "212"],
+      "correct": 0
+    },
+    {
+      "question": "¿Qué planeta es conocido como el 'planeta rojo'?",
+      "options": ["Venus", "Marte", "Júpiter", "Saturno"],
+      "correct": 1
+    },
+    {
+      "question": "¿Cuál es la unidad básica de la vida?",
+      "options": ["Átomo", "Molécula", "Célula", "Tejido"],
+      "correct": 2
+    }
+  ]
+}
